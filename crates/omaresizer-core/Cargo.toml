@@ -1,0 +1,13 @@
+[package]
+name = "omaresizer-core"
+version = "0.3.0"
+edition = "2021"
+description = "OMA-Resizer core logic (batch image resize / convert / watermark)"
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+image = { version = "0.25", default-features = false, features = ["jpeg", "png", "gif", "webp", "bmp"] }
+base64 = "0.22"
+
+[dev-dependencies]
+image = { version = "0.25", default-features = false, features = ["jpeg", "png"] }

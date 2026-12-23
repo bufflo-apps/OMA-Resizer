@@ -1,0 +1,51 @@
+{
+  "apps": [
+    {
+      "alarm_seen_version": "",
+      "design": "FastStone Photo Resizer-style batch converter: left file list with thumbnails and original->result preview, right options panel. Rust+Tauri, 10 themes, English default / Korean saved.",
+      "features": [
+        "Add files/folders by drag & drop or path, sub-folders toggle",
+        "Resize longest side / width / height / percent / keep, allow-upscale option",
+        "JPG/PNG/WebP or keep format, JPEG quality",
+        "Watermark text bottom-right",
+        "File name prefix / suffix / numbering _001",
+        "Save folder (empty = same folder), never overwrites originals by default",
+        "Progress popup + cancel, done/failed summary",
+        "Common progress/status card: start card with current item, real count + % (indeterminate when unknown, no fake %), done notice + close, failed notice stays until closed"
+      ],
+      "github": "",
+      "id": "omaresizer",
+      "kind": "desktop",
+      "last_run_method": "",
+      "latest": "v3",
+      "links": [],
+      "memo": "OneMoreApp public name OMA-Resizer. v1 2026-12-22; PC build/run not yet confirmed. v2 2026-12-23 common progress/status card; PC build/run not yet confirmed.",
+      "name": "OMA-Resizer",
+      "site": "",
+      "versions": [
+        {
+          "blocked": false,
+          "date": "2026-12-22",
+          "memo": "",
+          "note": "First version: batch resize (long/width/height/percent), jpg/png/webp, quality, watermark, prefix/suffix/numbering, save folder, never-overwrite default, preview table, progress popup + cancel, 10 themes, EN/KO.",
+          "status": "이전",
+          "version": "v1"
+        },
+        {
+          "version": "v2",
+          "date": "2026-12-23",
+          "note": "Common progress/status card (pastel caramel): adding files/folders (collect scan) and thumbnail loading show current item + real count/% or indeterminate; convert keeps its progress popup (real done/total/%/current, indeterminate when total is 0) and now also ends with a done/failed/cancelled notice instead of hiding silently; empty/demo convert explains why instead of doing nothing.",
+          "blocked": false,
+          "status": "최신",
+          "memo": ""
+        },
+        {
+          "version": "v3",
+          "date": "2026-12-24",
+          "note": "Display name unified to OMA-Resizer (OMA- distribution naming). No functional change."
+        }
+      ],
+      "zip_prefix": "omaresizer"
+    }
+  ]
+}
