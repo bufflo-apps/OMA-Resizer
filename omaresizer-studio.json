@@ -1,0 +1,68 @@
+{
+  "apps": [
+    {
+      "alarm_seen_version": "",
+      "design": "FastStone Photo Resizer-style batch converter: left file list with thumbnails and original->result preview, right options panel. Rust+Tauri, 10 themes, English default / Korean saved.",
+      "features": [
+        "Add files/folders by drag & drop or path, sub-folders toggle (JPG/PNG/GIF/WebP/BMP/TIFF in)",
+        "Resize longest side / width / height / percent / exact W×H / keep, allow-upscale option",
+        "Center crop ratio 1:1, 4:3, 3:2, 16:9, 9:16 or custom",
+        "JPG/PNG/WebP/AVIF/TIFF/BMP/GIF or keep format, JPG/AVIF quality",
+        "Target file size KB: quality search, then step-down shrink (warning if unreachable)",
+        "EXIF orientation applied (list, thumbnails, output); metadata not copied",
+        "Transparency kept for PNG/WebP/AVIF/TIFF; JPG/BMP flatten onto chosen background",
+        "Watermark text: 9 positions, opacity, size %, white/black",
+        "Presets: 7 built-in (Web/SNS/Story/Thumbnail/AVIF/Mail) + user presets saved locally",
+        "Parallel convert (workers auto = CPU, memory-capped), names assigned up front so outputs never collide",
+        "Thumbnail disk cache (~/.cache/omaresizer/thumbs, 256 MB cap) + 4-way parallel loading",
+        "Memory cap MB (default 1024): oversized images fail with a clear message, workers shrink to fit",
+        "Strict CSP (no inline script/style, no remote loads)",
+        "File name prefix / suffix / numbering _001",
+        "Save folder (empty = same folder), never overwrites originals by default",
+        "Progress popup + cancel, done/failed summary",
+        "Common progress/status card: start card with current item, real count + % (indeterminate when unknown, no fake %), done notice + close, failed notice stays until closed"
+      ],
+      "github": "",
+      "id": "omaresizer",
+      "kind": "desktop",
+      "last_run_method": "",
+      "latest": "v4",
+      "links": [],
+      "memo": "OneMoreApp public name OMA-Resizer. v1 2026-12-22; v2 2026-12-23 progress card; v3 2026-12-24 rename; v4 2026-12-28 common rules (parallel, thumb cache, EXIF, alpha, AVIF/TIFF, target KB, crop, watermark options, presets, CSP, memory cap). PC build/run not yet confirmed. AVIF output only (no pure-Rust AVIF decoder). Animated GIF/WebP converts to a still image.",
+      "name": "OMA-Resizer",
+      "site": "",
+      "versions": [
+        {
+          "blocked": false,
+          "date": "2026-12-22",
+          "memo": "",
+          "note": "First version: batch resize (long/width/height/percent), jpg/png/webp, quality, watermark, prefix/suffix/numbering, save folder, never-overwrite default, preview table, progress popup + cancel, 10 themes, EN/KO.",
+          "status": "이전",
+          "version": "v1"
+        },
+        {
+          "version": "v2",
+          "date": "2026-12-23",
+          "note": "Common progress/status card (pastel caramel): adding files/folders (collect scan) and thumbnail loading show current item + real count/% or indeterminate; convert keeps its progress popup (real done/total/%/current, indeterminate when total is 0) and now also ends with a done/failed/cancelled notice instead of hiding silently; empty/demo convert explains why instead of doing nothing.",
+          "blocked": false,
+          "status": "이전",
+          "memo": ""
+        },
+        {
+          "version": "v3",
+          "date": "2026-12-24",
+          "note": "Display name unified to OMA-Resizer (OMA- distribution naming). No functional change."
+        },
+        {
+          "version": "v4",
+          "date": "2026-12-28",
+          "note": "Common rules all: parallel convert with up-front unique names; thumbnail disk cache (256 MB cap, EXIF/alpha-aware PNG thumbs, 4-way loading); EXIF orientation for JPEG/PNG/WebP/TIFF; transparency kept (JPG/BMP flatten to chosen bg); AVIF/TIFF/BMP/GIF output added; target file size KB (quality search + shrink steps); center crop ratios + exact W×H mode; watermark 9 positions/opacity/size/color; 7 built-in + user presets; strict CSP; memory cap (default 1024 MB) limiting decode and worker count. Footer omaresizer-v4 · v0.4.0. v3 and below: do not build.",
+          "blocked": false,
+          "status": "최신",
+          "memo": ""
+        }
+      ],
+      "zip_prefix": "omaresizer"
+    }
+  ]
+}
